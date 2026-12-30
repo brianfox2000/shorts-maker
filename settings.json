@@ -1,0 +1,5 @@
+{
+  "highlight": ["free", "freedom"],
+  "corrections": { "chatgbt": "ChatGPT", "clod": "Claude" },
+  "highlightColor": "#fbbf24"
+}
